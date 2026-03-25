@@ -16,9 +16,10 @@ const {
  *   schemas:
  *     Task:
  *       type: object
- *       required: - title
+ *       required:
+ *         - title
  *       properties:
- *    id:
+ *         id:
  *           type: string
  *           description: Unique identifier (UUID)
  *         title:
